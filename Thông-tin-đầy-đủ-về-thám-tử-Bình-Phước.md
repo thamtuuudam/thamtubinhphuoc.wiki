@@ -1,5 +1,6 @@
 Với lòng yêu nghề của đội ngũ thám tử và bề dày kinh nghiệm được đúc kết từ quá trình làm việc thực tế nên Văn phòng công ty dịch vụ thám tử tư tại Bình Phước luôn làm hài lòng khách hàng bằng một kết quả thuyết phục nhất.
 Là dịch vụ thám tử uy tín chuyên nghiệp mà công ty chúng tôi với mong muốn nơi sự thật sẽ được làm sáng tỏ rõ ràng cho khách hàng.
+Theo: [Tham tu uu dam](https://dichvuthamtutu.info/)
 
 Vợ hoặc chồng của bạn thường về nhà muộn với lý do công việc. Khi vợ hoặc chồng của bạn trở về nhà, sau khi một bữa ăn tối im lặng, anh ta bác bỏ câu hỏi của bạn với lý do kỳ lạ ... Nếu bạn đang lo lắng rằng chồng hoặc vợ bạn đang có dấu hiệu bất thường và bạn muốn tìm hiểu, đây là một số phương pháp tiếp cận có thể giúp khẳng định nghi ngờ của bạn.
 
@@ -26,3 +27,4 @@ Thành thật mà nói , bạn tự hỏi bạn tại sao bạn không tin tư�
 Nếu bạn đời của bạn có vẻ ít quan tâm đến bạn không có nghĩa là họ đang lừa dối. Có thể chỉ đơn giản là làm việc muộn hoặc đi chơi với bạn bè. Nó cũng không phải là hiếm đối với những cặp vợ chồng đã ở bên nhau một thời gian dài .Hơn nữa, đôi khi họ là người nghiện công việc.
 
 Nếu bạn có bằng chứng cụ thể rằng chồng hoặc vợ của bạn đang ngoại tình.Bạn biết được thực tế tốt hơn là không biết gì. Có thể bạn đau đớn và suy sụp nhưng một thời gian sau bạn sẽ nhận ra rằng đó là một kinh nghiệm đau thương,luôn có một người xứng đáng với bạn và nó chắc chắn nhất không phải người này. Tìm kiếm sự hỗ trợ của bạn bè, gia đình và có thể bác sĩ hoặc nhân viên tư vấn để giúp bạn làm việc và trải qua giai đoạn khó khăn hiện tại. Quyết định có tiếp tục với  người bạn đời của bạn hay không là một quyết định khó khăn mà chỉ có bạn mới có thể quyết định. Bạn có thể đọc  những thông tin hữu ích làm thế nào để hàn gắn một cuộc hôn nhân sau ngoại tình.
+Nguồn: [Thám tử bình phước](https://dichvuthamtutu.info/van-phong-tham-tu-tphcm/tham-tu-binh-phuoc/)
